@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAILTECH | 철도건설장비 및 궤도시공 전문 포털</title>
+  <meta name="description" content="멀티플 타이 탬퍼(MTT), 밸러스트 레귤레이터, 궤도안정기 등 첨단 철도건설장비 도감, 궤도 시공 공정, 전문지식 문답, 현장 게시판 및 방명록">
+  
+  <!-- 웹 폰트 (Pretendard & Rajdhani & FontAwesome) -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800;900&family=Rajdhani:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- 커스텀 스타일시트 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 최상단 해저드 안전 스트라이프 바 -->
+  <div class="hazard-top-bar"></div>
+
+  <!-- 상단 내비게이션 바 -->
+  <nav class="navbar">
+    <a href="#hero" class="nav-brand">
+      <div class="brand-icon">
+        <i class="fa-solid fa-train-subway"></i>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">RAIL<span>TECH</span></div>
+        <div class="brand-subtitle">Railway Engineering Portal</div>
+      </div>
+    </a>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero" class="nav-link active"><i class="fa-solid fa-house"></i> 홈/현황</a></li>
+      <li><a href="#equipment" class="nav-link"><i class="fa-solid fa-truck-monster"></i> 철도건설장비 종류</a></li>
+      <li><a href="#process" class="nav-link"><i class="fa-solid fa-diagram-project"></i> 궤도 시공공정</a></li>
+      <li><a href="#qa" class="nav-link"><i class="fa-solid fa-circle-question"></i> 전문지식 문답</a></li>
+      <li><a href="#board" class="nav-link"><i class="fa-solid fa-clipboard-list"></i> 현장 게시판</a></li>
+      <li><a href="#guestbook" class="nav-link"><i class="fa-solid fa-signature"></i> 방문록</a></li>
+      <li><a href="#standards" class="nav-link"><i class="fa-solid fa-book-bookmark"></i> 안전·기술규격</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        <span>현장 관제 정상</span>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="메뉴 열기">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =================================================================
+       히어로 섹션 (HERO SECTION)
+       ================================================================= -->
+  <section class="hero-section" id="hero">
+    <!-- 인터랙티브 철도 궤도 및 테크니컬 배경 -->
+    <div class="hero-rail-bg">
+      <svg class="rail-tracks-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 800" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="railGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ffb703" stop-opacity="0.6"/>
+            <stop offset="50%" stop-color="#00b4d8" stop-opacity="0.3"/>
+            <stop offset="100%" stop-color="#ffb703" stop-opacity="0.1"/>
+          </linearGradient>
+        </defs>
+        <!-- 3D 원근 궤도 라인 -->
+        <line x1="700" y1="100" x2="-200" y2="900" stroke="url(#railGrad)" stroke-width="4" />
+        <line x1="700" y1="100" x2="1600" y2="900" stroke="url(#railGrad)" stroke-width="4" />
+        <!-- 침목 그리드 라인 -->
+        <line x1="650" y1="150" x2="750" y2="150" stroke="#ffb703" stroke-opacity="0.3" stroke-width="3" />
+        <line x1="580" y1="220" x2="820" y2="220" stroke="#ffb703" stroke-opacity="0.3" stroke-width="3.5" />
+        <line x1="480" y1="310" x2="920" y2="310" stroke="#ffb703" stroke-opacity="0.35" stroke-width="4" />
+        <line x1="350" y1="430" x2="1050" y2="430" stroke="#ffb703" stroke-opacity="0.4" stroke-width="5" />
+        <line x1="180" y1="580" x2="1220" y2="580" stroke="#ffb703" stroke-opacity="0.45" stroke-width="6" />
+        <line x1="-50" y1="760" x2="1450" y2="760" stroke="#ffb703" stroke-opacity="0.5" stroke-width="8" />
+      </svg>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <i class="fa-solid fa-shield-halved"></i> HEAVY-DUTY RAILWAY ENGINEERING
+      </div>
+      <h1 class="hero-title">
+        대한민국 철도 인프라의 미래를 여는<br>
+        <span class="highlight">최첨단 철도건설·유지보수 장비</span> 포털
+      </h1>
+      <p class="hero-desc">
+        멀티플 타이 탬퍼(MTT), 밸러스트 레귤레이터, 궤도안정기 등 거대한 노란 거인들의 정밀 제원과 
+        철도 궤도 시공 공정, 엔지니어 전문지식 문답 및 현장 소통 공간을 제공합니다.
+      </p>
+
+      <div class="hero-btn-group">
+        <a href="#equipment" class="btn-primary">
+          <i class="fa-solid fa-truck-monster"></i> 철도건설장비 도감 탐색
+        </a>
+        <a href="#qa" class="btn-outline">
+          <i class="fa-solid fa-circle-question"></i> 전문지식 문답 참여
+        </a>
+        <a href="#board" class="btn-outline">
+          <i class="fa-solid fa-pen-to-square"></i> 현장 게시판 바로가기
+        </a>
+      </div>
+
+      <!-- 히어로 통계 카드 -->
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-gears"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">8+ 기종</div>
+            <div class="stat-label">핵심 궤도건설 장비군</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-gauge-high"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">±1.0 mm</div>
+            <div class="stat-label">ALC 초정밀 궤도 정정</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">2,200 m/h</div>
+            <div class="stat-label">3침목 동시 고속 다짐</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fa-solid fa-shield-check"></i></div>
+          <div class="stat-info">
+            <div class="stat-value">0 건</div>
+            <div class="stat-label">현장 무재해 목표 관리</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       실시간 현장 관제 대시보드 위젯 (DASHBOARD)
+       ================================================================= -->
+  <section class="section" style="padding-top: 0;">
+    <div class="control-dashboard">
+      <div class="dashboard-header">
+        <div class="dashboard-title">
+          <i class="fa-solid fa-satellite-dish"></i>
+          <span>전국 궤도 기계화 시공 및 장비 가동 현황판</span>
+        </div>
+        <div style="font-family: var(--font-mono); font-size: 0.85rem; color: var(--tech-cyan);">
+          <i class="fa-regular fa-clock"></i> 시스템 시각: <span id="liveTime">로딩 중...</span>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <div class="dash-item">
+          <div class="dash-item-top">
+            <span>금일 누적 탬핑 연장</span>
+            <span style="color: var(--primary-yellow);"><i class="fa-solid fa-arrow-trend-up"></i> 정상 진행</span>
+          </div>
+          <div class="dash-item-val">
+            <span id="simTampingMeter">18,452</span> <span>m</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" style="width: 78%;"></div>
+          </div>
+        </div>
+
+        <div class="dash-item">
+          <div class="dash-item-top">
+            <span>본선 레일 중립온도(무응력)</span>
+            <span style="color: var(--tech-cyan);"><i class="fa-solid fa-temperature-three-quarters"></i> 적정 범위</span>
+          </div>
+          <div class="dash-item-val">
+            29.4 <span>℃ (기준 28~32℃)</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill cyan" style="width: 65%;"></div>
+          </div>
+        </div>
+
+        <div class="dash-item">
+          <div class="dash-item-top">
+            <span>궤도 품질 지수 (TQI)</span>
+            <span style="color: #38b000;"><i class="fa-solid fa-circle-check"></i> 최우수</span>
+          </div>
+          <div class="dash-item-val">
+            98.8 <span>/ 100 pt</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" style="width: 98%; background: #38b000;"></div>
+          </div>
+        </div>
+
+        <div class="dash-item">
+          <div class="dash-item-top">
+            <span>주요 궤도장비 가동률</span>
+            <span style="color: var(--primary-yellow);"><i class="fa-solid fa-truck-fast"></i> 전 기종 가동</span>
+          </div>
+          <div class="dash-item-val">
+            100 <span>% (12/12 편성)</span>
+          </div>
+          <div class="progress-bar-bg">
+            <div class="progress-bar-fill" style="width: 100%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       1. 철도건설장비 종류 (EQUIPMENT SHOWCASE)
+       ================================================================= -->
+  <section class="section" id="equipment">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-list-check"></i> EQUIPMENT CATALOG</span>
+      <h2 class="section-title">철도건설 및 유지보수 <span>주요 장비 종류</span></h2>
+      <p class="section-subtitle">
+        궤도의 다짐, 자갈 단면 정리, 동적 안정화, 레일 용접, 갱환 등 고품질 철도 궤도를 책임지는 특수 중장비를 소개합니다.
+      </p>
+    </div>
+
+    <!-- 카테고리 필터 버튼 -->
+    <div class="category-filter-bar" id="equipmentFilterBar">
+      <!-- JS로 동적 생성 -->
+    </div>
+
+    <!-- 장비 카드 그리드 -->
+    <div class="equipment-grid" id="equipmentGrid">
+      <!-- JS로 동적 생성 -->
+    </div>
+  </section>
+
+  <!-- =================================================================
+       2. 궤도 시공 공정 가이드 (CONSTRUCTION PROCESS)
+       ================================================================= -->
+  <section class="section" id="process" style="background: rgba(10, 14, 23, 0.6); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-diagram-project"></i> STEP-BY-STEP WORKFLOW</span>
+      <h2 class="section-title">철도 궤도 시공 <span>5단계 프로세스</span></h2>
+      <p class="section-subtitle">
+        토공 노반 조성부터 장비 투입 정밀 탬핑, 동적 안정화 및 영업선 개통까지의 표준 시공 공정입니다.
+      </p>
+    </div>
+
+    <div class="process-timeline" id="processTimeline">
+      <!-- JS로 동적 생성 -->
+    </div>
+  </section>
+
+  <!-- =================================================================
+       3. 전문지식 문답 (TECHNICAL Q&A)
+       ================================================================= -->
+  <section class="section" id="qa">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-graduation-cap"></i> KNOWLEDGE BASE & Q&A</span>
+      <h2 class="section-title">궤도 공학 <span>전문지식 문답</span></h2>
+      <p class="section-subtitle">
+        장대레일 축력 관리, 궤도틀림 규격, MTT 운용 노하우 등 현장 실무 기술 지식을 공유하고 질의응답을 나눕니다.
+      </p>
+    </div>
+
+    <div class="qa-layout">
+      <!-- 좌측: Q&A 검색 및 아코디언 목록 -->
+      <div class="qa-main-panel">
+        <div class="qa-search-bar">
+          <div class="search-input-wrap">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="qaSearchInput" class="tech-input" placeholder="궁금한 철도 기술 용어(예: 융기량, 중립온도, 궤도틀림)를 검색하세요...">
+          </div>
+        </div>
+
+        <div class="qa-accordion" id="qaAccordion">
+          <!-- JS로 동적 생성 -->
+        </div>
+      </div>
+
+      <!-- 우측: 신규 질문 등록 카드 -->
+      <div class="qa-side-card">
+        <h3 class="side-card-title">
+          <i class="fa-solid fa-comment-dots"></i> 전문 엔지니어에게 질문하기
+        </h3>
+        <p style="color: var(--text-dim); font-size: 0.85rem; margin-bottom: 1.2rem;">
+          철도 장비 운용 및 시공에 관한 궁금증을 등록하시면 기술지원팀 엔지니어의 공식 답변이 생성됩니다.
+        </p>
+
+        <form id="qaQuestionForm">
+          <div class="form-group">
+            <label class="form-label">질문자 이름 / 소속</label>
+            <input type="text" id="qaAuthor" class="tech-input" placeholder="예: 시공엔지니어_이" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">질문 분야</label>
+            <select id="qaCategory" class="tech-select" required>
+              <option value="track">궤도 구조 및 선형</option>
+              <option value="equipment">기계화 시공 및 장비운용</option>
+              <option value="standard">정비 기준 및 허용오차</option>
+              <option value="maintenance">유지보수 및 용접공법</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">질문 내용</label>
+            <textarea id="qaQuestion" class="tech-textarea" placeholder="상세한 기술 질문을 입력해주세요..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+            <i class="fa-solid fa-paper-plane"></i> 질문 등록하기
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       4. 현장 게시판 (COMMUNITY BOARD)
+       ================================================================= -->
+  <section class="section" id="board">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-chalkboard-user"></i> FIELD COMMUNITY</span>
+      <h2 class="section-title">철도건설 <span>현장 게시판</span></h2>
+      <p class="section-subtitle">
+        전국 궤도 시공 사례, 신기술 공유, 야간 차단작업 현장 이야기와 안전 공지사항을 확인하세요.
+      </p>
+    </div>
+
+    <div class="board-container">
+      <div class="board-top-actions">
+        <!-- 카테고리 탭 -->
+        <div class="board-category-tabs" id="boardCategoryTabs">
+          <!-- JS 동적 생성 -->
+        </div>
+
+        <!-- 검색창 및 글쓰기 버튼 -->
+        <div style="display: flex; gap: 0.8rem; flex-wrap: wrap;">
+          <div class="search-input-wrap" style="width: 240px;">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="boardSearchInput" class="tech-input" placeholder="게시글 검색..." style="padding-top: 0.5rem; padding-bottom: 0.5rem;">
+          </div>
+          <button class="btn-primary" id="btnNewPost" style="padding: 0.5rem 1.4rem; font-size: 0.9rem;">
+            <i class="fa-solid fa-pen"></i> 글쓰기
+          </button>
+        </div>
+      </div>
+
+      <!-- 게시판 테이블 -->
+      <div style="overflow-x: auto;">
+        <table class="board-table">
+          <thead>
+            <tr>
+              <th style="text-align: center; width: 60px;">번호</th>
+              <th style="width: 100px;">분류</th>
+              <th>제목</th>
+              <th style="width: 130px;">작성자</th>
+              <th style="width: 110px;">작성일</th>
+              <th style="width: 70px; text-align: center;">조회</th>
+            </tr>
+          </thead>
+          <tbody id="boardTableBody">
+            <!-- JS 동적 렌더링 -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       5. 방문록 (GUESTBOOK)
+       ================================================================= -->
+  <section class="section" id="guestbook" style="background: rgba(10, 14, 23, 0.6); border-top: 1px solid var(--border-subtle);">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-signature"></i> VISITOR GUESTBOOK</span>
+      <h2 class="section-title">엔지니어 <span>현장 방문록</span></h2>
+      <p class="section-subtitle">
+        사이트 방문 기념 서명과 현장 동료들을 위한 응원 메시지, 안전 기원 스탬프를 남겨주세요.
+      </p>
+    </div>
+
+    <div class="guestbook-layout">
+      <!-- 좌측: 방문록 작성 폼 -->
+      <div class="guestbook-form-card">
+        <h3 class="side-card-title">
+          <i class="fa-solid fa-feather-pointed"></i> 방문 서명 남기기
+        </h3>
+
+        <form id="guestbookForm">
+          <div class="form-group">
+            <label class="form-label">방문자 성함 / 닉네임</label>
+            <input type="text" id="gbName" class="tech-input" placeholder="예: 김철도 기장" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">소속 / 관심분야</label>
+            <input type="text" id="gbOrg" class="tech-input" placeholder="예: 궤도보선단 / 철도매니아" required>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">스탬프 / 배지 선택</label>
+            <div class="stamp-selector">
+              <button type="button" class="stamp-btn active" data-badge="안전제일">안전제일</button>
+              <button type="button" class="stamp-btn" data-badge="현장응원">현장응원</button>
+              <button type="button" class="stamp-btn" data-badge="기술혁신">기술혁신</button>
+              <button type="button" class="stamp-btn" data-badge="방문인증">방문인증</button>
+              <button type="button" class="stamp-btn" data-badge="장비최고">장비최고</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label">방문 메시지</label>
+            <textarea id="gbMessage" class="tech-textarea" placeholder="방문 소감 또는 현장 응원 한마디를 남겨주세요!" required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+            <i class="fa-solid fa-check"></i> 방문록 등록하기
+          </button>
+        </form>
+      </div>
+
+      <!-- 우측: 방문록 카드 그리드 -->
+      <div class="guestbook-grid" id="guestbookGrid">
+        <!-- JS 동적 렌더링 -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       6. 안전 수칙 및 기술 규격 퀵 레퍼런스 (STANDARDS)
+       ================================================================= -->
+  <section class="section" id="standards">
+    <div class="section-header">
+      <span class="section-badge"><i class="fa-solid fa-book-bookmark"></i> TECHNICAL STANDARDS</span>
+      <h2 class="section-title">궤도 안전관리 및 <span>기술 규격 기준표</span></h2>
+      <p class="section-subtitle">
+        국내 철도시설 기술기준에 따른 주요 궤도 정비 한도 및 현장 안전 5대 수칙 요약입니다.
+      </p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem;">
+      <div class="stat-card" style="flex-direction: column; align-items: flex-start; padding: 1.8rem;">
+        <div style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem;">
+          <i class="fa-solid fa-triangle-exclamation" style="font-size: 1.6rem; color: var(--primary-yellow);"></i>
+          <h4 style="color: #fff; font-size: 1.15rem;">야간 차단작업 5대 안전수칙</h4>
+        </div>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+          <li><i class="fa-solid fa-check" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 25kV 전차선 단전 및 단락접지용구 설치 확인</li>
+          <li><i class="fa-solid fa-check" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 장비 전·후방 안전감시원 및 열차감시원 배치</li>
+          <li><i class="fa-solid fa-check" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 작업반경 10m 내 안전 펜스 및 접근 경보등 가동</li>
+          <li><i class="fa-solid fa-check" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 개인보호구(안전모, 안전화, 방진마스크) 100% 착용</li>
+          <li><i class="fa-solid fa-check" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 개통 전 궤간·수평 100% 검측 및 공구 수거</li>
+        </ul>
+      </div>
+
+      <div class="stat-card" style="flex-direction: column; align-items: flex-start; padding: 1.8rem;">
+        <div style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem;">
+          <i class="fa-solid fa-ruler" style="font-size: 1.6rem; color: var(--tech-cyan);"></i>
+          <h4 style="color: #fff; font-size: 1.15rem;">본선 궤도틀림 정비 허용 한도</h4>
+        </div>
+        <table class="spec-table" style="margin: 0; font-size: 0.85rem;">
+          <tr>
+            <th style="width: 45%;">궤간 (Gauge)</th>
+            <td>+4mm / -2mm 이내 (고속선 기준)</td>
+          </tr>
+          <tr>
+            <th>수평 (Crosslevel)</th>
+            <td>±3mm 이내 (캔트 제외)</td>
+          </tr>
+          <tr>
+            <th>고저 (Level)</th>
+            <td>±3mm / 10m 실 기준</td>
+          </tr>
+          <tr>
+            <th>방향 (Alignment)</th>
+            <td>±3mm / 10m 실 기준</td>
+          </tr>
+          <tr>
+            <th>평면성 (Twist)</th>
+            <td>2.0mm / 5m 기준</td>
+          </tr>
+        </table>
+      </div>
+
+      <div class="stat-card" style="flex-direction: column; align-items: flex-start; padding: 1.8rem;">
+        <div style="display: flex; align-items: center; gap: 0.8rem; margin-bottom: 1rem;">
+          <i class="fa-solid fa-temperature-arrow-up" style="font-size: 1.6rem; color: var(--accent-orange);"></i>
+          <h4 style="color: #fff; font-size: 1.15rem;">장대레일 온도별 서행 기준</h4>
+        </div>
+        <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem; color: var(--text-muted);">
+          <li><strong style="color: #fff;">55℃ 이상 ~ 60℃ 미만:</strong> 주의 운전 (감시원 순회)</li>
+          <li><strong style="color: var(--primary-yellow);">60℃ 이상 ~ 64℃ 미만:</strong> 최고속도 230km/h 이하 감속 서행</li>
+          <li><strong style="color: var(--accent-orange);">64℃ 이상 ~ 68℃ 미만:</strong> 최고속도 70km/h 이하 감속 서행</li>
+          <li><strong style="color: #ff4d6d;">68℃ 이상:</strong> 열차 운행 일시 중지 및 레일 살수 냉각</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       공통 모달 팝업 구조
+       ================================================================= -->
+  <div class="modal-overlay" id="commonModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalTitle">모달 제목</h3>
+        <button class="modal-close-btn" id="modalCloseBtn" aria-label="닫기">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =================================================================
+       푸터 (FOOTER)
+       ================================================================= -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand-title" style="font-size: 1.6rem;">RAIL<span>TECH</span></div>
+        <div class="brand-subtitle" style="margin-top: 0.2rem;">Railway Construction & Engineering</div>
+        <p>
+          철도 건설 및 궤도 기계화 시공의 정밀성과 안전을 지향하는 전문 엔지니어링 기술 플랫폼입니다. 
+          전국의 궤도 보선원, 기계화 장비 기장, 철도 토목 기술인을 응원합니다.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">주요 장비 바로가기</h4>
+        <ul class="footer-links">
+          <li><a href="#equipment">멀티플 타이 탬퍼 (MTT)</a></li>
+          <li><a href="#equipment">밸러스트 레귤레이터 (BR)</a></li>
+          <li><a href="#equipment">동적 궤도안정기 (DTS)</a></li>
+          <li><a href="#equipment">밸러스트 클리너 (BC)</a></li>
+          <li><a href="#equipment">플래시 버트 용접차</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">커뮤니티 & 지식</h4>
+        <ul class="footer-links">
+          <li><a href="#process">5단계 시공 공정 가이드</a></li>
+          <li><a href="#qa">궤도공학 전문 Q&A</a></li>
+          <li><a href="#board">현장 시공 게시판</a></li>
+          <li><a href="#guestbook">엔지니어 방명록</a></li>
+          <li><a href="#standards">기술 규격 레퍼런스</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">기술 지원 및 안내</h4>
+        <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0.8rem;">
+          <i class="fa-solid fa-location-dot" style="color: var(--primary-yellow); margin-right: 0.4rem;"></i> 대한민국 철도 궤도 기술지원센터
+        </p>
+        <p style="font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 0.8rem;">
+          <i class="fa-solid fa-phone" style="color: var(--tech-cyan); margin-right: 0.4rem;"></i> 24시간 현장 기술지원 핫라인
+        </p>
+        <div style="margin-top: 1rem;">
+          <span class="badge-notice" style="font-size: 0.75rem;">무재해 안전 최우선</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 RAILTECH Railway Engineering Portal. All rights reserved.</div>
+      <div>Designed with Industrial Precision for Heavy Rail Equipment</div>
+    </div>
+  </footer>
+
+  <!-- 자바스크립트 로드 -->
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
